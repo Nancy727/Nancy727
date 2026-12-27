@@ -11,6 +11,12 @@
   </p>
 </div>
 
+## Featured project
+
+[GazeHum · AI Attendance System](https://github.com/Nancy727/Intelligent_AI_Attendance_System)
+
+Students scan a QR code to join a class. A linear SVM uses facial embeddings to verify identity, with an optional voice check. I built the interface in Streamlit, connected it to Supabase, and deployed the app on AWS EC2 using Docker.
+
 ---
 
 ### 💫 About Me
